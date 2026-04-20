@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather Dashboard</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP RIGHT NAME -->
+<div class="top-right">
+  <p><b>B. Lakshmi Prasanna</b></p>
+  <p>Roll No: 25WH5A0508</p>
+</div>
+
+<!-- MAIN CENTER -->
+<div class="container">
+
+  <h1>🌦️ Weather Dashboard</h1>
+  <p class="subtitle">Real-time weather insights</p>
+
+  <!-- SEARCH -->
+  <div class="search-box">
+    <input type="text" id="city" placeholder="Enter city name">
+    <button onclick="getWeather()">Search</button>
+  </div>
+
+  <!-- STATUS -->
+  <div id="status" class="status"></div>
+
+  <!-- CARDS -->
+  <div class="cards" id="weatherData" style="display:none;">
+    <div class="card">
+      <h3>City</h3>
+      <p id="cityName"></p>
+    </div>
+
+    <div class="card">
+      <h3>Temperature</h3>
+      <p id="temp"></p>
+    </div>
+
+    <div class="card">
+      <h3>Humidity</h3>
+      <p id="humidity"></p>
+    </div>
+
+    <div class="card">
+      <h3>Wind</h3>
+      <p id="wind"></p>
+    </div>
+  </div>
+
+  <!-- GRAPH -->
+  <div class="chart-box" id="chartBox" style="display:none;">
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
